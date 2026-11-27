@@ -1,4 +1,4 @@
-##Hardware/ IO MAP 
+## Hardware/ IO MAP 
 8255 Register used 
 - 0x640 Port A Digit Select
 - Ox641 Port B Pattern for the Segment
